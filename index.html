@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:;" />
+  <title>Portfolio | Aspiring Developer & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-orb"></div>
+    <p>Launching Experience</p>
+  </div>
+
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+  <canvas id="bg-canvas"></canvas>
+  <div class="scroll-progress"></div>
+
+  <header class="topbar glass">
+    <a class="logo" href="#hero">Pavan</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" aria-label="Toggle theme">◐</button>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero">
+      <div class="hero-content">
+        <p class="eyebrow">Aspiring Developer & Designer</p>
+        <h1>
+          Building secure systems,
+          <span>beautiful interfaces</span>,
+          and solutions that matter.
+        </h1>
+        <p class="tagline">
+          I combine cybersecurity thinking, product design, and real-world execution to shape reliable digital experiences for people and communities.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Let’s Connect</a>
+        </div>
+      </div>
+      <div class="hero-orbs">
+        <div class="orb one"></div>
+        <div class="orb two"></div>
+        <div class="orb three"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section glass reveal">
+      <h2>About Me</h2>
+      <p>
+        I design and build purpose-driven products with a systems mindset. My work spans
+        <strong>Jade</strong>, a policy-driven browser extension for web security,
+        <strong>CivicFlo</strong> for civic issue reporting, and <strong>Sahayak</strong>,
+        a worker-first platform blending AI and FinTech for social protection. Alongside development,
+        I create visual identities and client-ready design systems through <strong>Pastel Pixels</strong>.
+      </p>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Click a project card to open an interactive case study page.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card glass" data-project="jade" data-link="./project.html?project=jade">
+          <div class="project-top">
+            <h3>Jade</h3>
+            <span class="chip">Security</span>
+          </div>
+          <p>Policy-driven JavaScript browser extension built to improve user-side security control.</p>
+          <p class="stack">Tech: JavaScript, Web APIs, Policy Engine</p>
+          <p class="project-cta">Open Case Study →</p>
+        </article>
+        <article class="project-card glass" data-project="civicflo" data-link="./project.html?project=civicflo">
+          <div class="project-top">
+            <h3>CivicFlo</h3>
+            <span class="chip">Civic-Tech</span>
+          </div>
+          <p>Civic issue reporting platform for structured community problem tracking and resolution.</p>
+          <p class="stack">Tech: JavaScript, APIs, Mapping Workflows</p>
+          <p class="project-cta">Open Case Study →</p>
+        </article>
+        <article class="project-card glass" data-project="sahayak" data-link="./project.html?project=sahayak">
+          <div class="project-top">
+            <h3>Sahayak</h3>
+            <span class="chip">Impact</span>
+          </div>
+          <p>Gig worker protection platform connecting AI support, FinTech services, and social impact tools.</p>
+          <p class="stack">Tech: JavaScript, AI Integrations, FinTech Flows</p>
+          <p class="project-cta">Open Case Study →</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section glass reveal">
+      <h2>Experience</h2>
+      <div class="timeline-item">
+        <h3>Graphic Designer — Pastel Pixels</h3>
+        <p>Delivered freelance visual solutions with strong client collaboration, catalog design systems, and brand-first storytelling assets.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>Floating clusters that react to pointer movement.</p>
+      </div>
+      <div class="skills-wrap glass">
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <div class="tags">
+            <span>C</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <div class="tags">
+            <span>Git</span><span>Canva</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Concepts</h3>
+          <div class="tags">
+            <span>Web Security</span><span>Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership" class="section glass reveal">
+      <h2>Leadership & Activities</h2>
+      <div class="activity-grid">
+        <article>
+          <h3>Lead Coordinator</h3>
+          <p>Organized and led event execution with team operations, communication, and delivery ownership.</p>
+        </article>
+        <article>
+          <h3>Hackathon Participant</h3>
+          <p>Built rapid prototypes under constraints while collaborating across design and development tracks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Let’s build secure, impactful experiences together.</p>
+      </div>
+      <form class="glass contact-form" data-contact-email="pavans01@gmail.com">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="company" autocomplete="off" tabindex="-1" aria-hidden="true" class="honeypot" />
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+      <p id="form-status" class="form-status"></p>
+      <div class="socials">
+        <a href="https://github.com/Pavansa-ai" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
